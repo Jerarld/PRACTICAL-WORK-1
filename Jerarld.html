@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bumblebee Movie</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Internal CSS */
+    body {
+      background-color: #f8f9fa;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background-color: #ffc107;
+      padding: 20px;
+      text-align: center;
+      color: #000;
+    }
+    .movie-poster {
+      width:300px;
+      max-width:300px;
+      border-radius:1500px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .footer {
+      margin-top: 30px;
+      padding: 10px;
+      text-align: center;
+      background-color: #343a40;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Bumblebee - Now Showing!</h1>
+  </header>
+
+  <!-- Bootstrap Container -->
+  <div class="container mt-4">
+    <div class="row">
+      <!-- Movie Poster -->
+      <div class="col-md-4 text-center">
+        <img src="C:\Users\User\New folder\HTML BootStrap\images\bumblebee-poster 2.jpg" alt="Bumblebee Poster" class="movie-poster">
+      </div>
+
+      <!-- Movie Info -->
+      <div class="col-md-8">
+        <h2>Movie Synopsis</h2>
+        <p>On the run in the year 1987, Bumblebee finds refuge in a junkyard in a small California beach town. Charlie, on the cusp of turning 18, discovers the battle-scarred and broken Bumblebee. What follows is a heartwarming friendship and a fight for survival as Decepticons hunt him down.</p>
+
+        <ul class="list-group mb-3">
+          <li class="list-group-item"><strong>Release Date:</strong> December 21, 2018</li>
+          <li class="list-group-item"><strong>Show Times:</strong> 1:00 PM, 4:30 PM, 8:00 PM</li>
+          <li class="list-group-item"><strong>Cast:</strong> Hailee Steinfeld, John Cena, Jorge Lendeborg Jr.</li>
+          <li class="list-group-item"><strong>Additional Info:</strong> Directed by Travis Knight | Genre: Action, Adventure, Sci-Fi</li>
+        </ul>
+
+        <!-- Hyperlink -->
+        <a href="https://www.imdb.com/title/tt4701182/" target="_blank" class="btn btn-warning">View on IMDb</a>
+      </div>
+    </div>
+
+    <!-- Bootstrap Card Component -->
+    <div class="row mt-5">
+      <div class="col-md-12">
+        <div class="card shadow">
+          <div class="card-body">
+            <h4 class="card-title">Why You Should Watch</h4>
+            <p class="card-text">Bumblebee brings a refreshing and emotional origin story to the Transformers universe, with a perfect blend of action, humor, and heart. A must-watch for both fans and newcomers!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>&copy; 2025 Cinema Showcase | Designed by Jerarld</p>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
